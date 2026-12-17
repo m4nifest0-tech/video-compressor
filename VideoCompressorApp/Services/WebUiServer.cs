@@ -305,7 +305,7 @@ public class WebUiServer
         {
             HttpOnly = true,
             SameSite = Microsoft.AspNetCore.Http.SameSiteMode.Lax,
-            Secure = false, // interfaccia pensata per rete locale in HTTP semplice
+            Secure = true,
             Expires = DateTimeOffset.UtcNow + SessionLifetime,
             Path = "/",
         });
